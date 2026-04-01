@@ -1,0 +1,18 @@
+## This file must be renamed to local.properties and should NOT be committed to version control.
+## Copy this file to local.properties and fill in your credentials.
+sdk.dir=/Users/YOUR_USERNAME/Library/Android/sdk
+
+# Supabase Configuration
+# Get these values from your Supabase project settings (supabase status)
+supabase.url=YOUR_SUPABASE_URL
+supabase.key=YOUR_SUPABASE_ANON_KEY
+
+# Example:
+# supabase.url=http://localhost:54321
+# supabase.key=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
+
+# Google OAuth Configuration (optional)
+google.oauth.key=YOUR_GOOGLE_OAUTH_CLIENT_ID
+
+# Example:
+# google.oauth.key=123456789-abcdefghijklmnopqrstuvwxyz.apps.googleusercontent.com
